@@ -1,0 +1,17 @@
+{
+  "name": "aut-ethical-web-extraction-feeds",
+  "displayName": "Ethical Public Data Fetching via RSS, Sitemaps, and Rate-Limited APIs (Thu thập dữ liệu công khai chuẩn mực qua RSS, Sitemap và API giới hạn tốc độ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-ethical-web-extraction-feeds",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Ethical Public Data Fetching via RSS, Sitemaps, and Rate-Limited APIs | Thu thập dữ liệu công khai chuẩn mực qua RSS, Sitemap và API giới hạn tốc độ - Xây dựng trình thu thập dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-ethical-web-extraction-feeds (Thu thập dữ liệu công khai chuẩn mực qua RSS, Sitemap và API giới hạn tốc độ) to my current task",
+    "Validate inputs and checklist for aut-ethical-web-extraction-feeds"
+  ]
+}
